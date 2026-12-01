@@ -1,0 +1,481 @@
+{
+  "generatedAt": "2026-12-01T14:58:42.573Z",
+  "evalCommit": "32873563f91ee358caa800ac99d5003ae8152eac",
+  "evalWorkingTreeChanges": 12,
+  "correctness": [
+    {
+      "dataset": "zh-semantics-v1",
+      "mode": "B4",
+      "found": "38/38",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [
+        true
+      ],
+      "differentResponsesFromB4": null,
+      "differentIdsFromB4": 0
+    },
+    {
+      "dataset": "zh-semantics-v1",
+      "mode": "F1",
+      "found": "38/38",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [
+        true
+      ],
+      "differentResponsesFromB4": 0,
+      "differentIdsFromB4": 0
+    },
+    {
+      "dataset": "zh-semantics-v1",
+      "mode": "F2",
+      "found": "38/38",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [
+        true
+      ],
+      "differentResponsesFromB4": null,
+      "differentIdsFromB4": 4
+    },
+    {
+      "dataset": "real-34-v1",
+      "mode": "B4",
+      "found": "49/50",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [],
+      "differentResponsesFromB4": null,
+      "differentIdsFromB4": 0
+    },
+    {
+      "dataset": "real-34-v1",
+      "mode": "F1",
+      "found": "49/50",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [],
+      "differentResponsesFromB4": 0,
+      "differentIdsFromB4": 0
+    },
+    {
+      "dataset": "real-34-v1",
+      "mode": "F2",
+      "found": "49/50",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [],
+      "differentResponsesFromB4": null,
+      "differentIdsFromB4": 12
+    },
+    {
+      "dataset": "zh-contiguous-holdout-v1",
+      "mode": "B4",
+      "found": "63/63",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [],
+      "differentResponsesFromB4": null,
+      "differentIdsFromB4": 0
+    },
+    {
+      "dataset": "zh-contiguous-holdout-v1",
+      "mode": "F1",
+      "found": "63/63",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [],
+      "differentResponsesFromB4": 0,
+      "differentIdsFromB4": 0
+    },
+    {
+      "dataset": "zh-contiguous-holdout-v1",
+      "mode": "F2",
+      "found": "63/63",
+      "forbidden": 0,
+      "zeroViolations": 0,
+      "ranking": [],
+      "differentResponsesFromB4": null,
+      "differentIdsFromB4": 3
+    }
+  ],
+  "scale": {
+    "short-200000": {
+      "B4": {
+        "indexBytes": 6424961286,
+        "buildMs": 277660,
+        "jsHeapMB": 3138,
+        "rssAfterQueriesMB": 3720,
+        "han": {
+          "p50": 67.8,
+          "p95": 647.8,
+          "max": 1271.6
+        },
+        "latin": {
+          "p50": 3.4,
+          "p95": 67.1,
+          "max": 83
+        },
+        "hanFirst": {
+          "p50": 73,
+          "p95": 648.8,
+          "max": 1255.3
+        },
+        "latinFirst": {
+          "p50": 5.8,
+          "p95": 69,
+          "max": 112
+        }
+      },
+      "F1": {
+        "indexBytes": 7803105542,
+        "buildMs": 393437,
+        "jsHeapMB": 156,
+        "rssAfterQueriesMB": 959,
+        "han": {
+          "p50": 54.4,
+          "p95": 666.9,
+          "max": 1203.7
+        },
+        "latin": {
+          "p50": 3.4,
+          "p95": 62.1,
+          "max": 77
+        },
+        "hanFirst": {
+          "p50": 57.5,
+          "p95": 668.1,
+          "max": 1226
+        },
+        "latinFirst": {
+          "p50": 3.7,
+          "p95": 62.7,
+          "max": 78
+        },
+        "updateMs": {
+          "p50": 0.4,
+          "p95": 2.4,
+          "max": 2.4
+        }
+      },
+      "F2A": {
+        "indexBytes": 2338725888,
+        "buildMs": 269530,
+        "jsHeapMB": 144,
+        "rssAfterQueriesMB": 1418,
+        "han": {
+          "p50": 39.3,
+          "p95": 278.3,
+          "max": 1302.8
+        },
+        "latin": {
+          "p50": 5.8,
+          "p95": 51.6,
+          "max": 105.9
+        },
+        "hanFirst": {
+          "p50": 48.9,
+          "p95": 329.1,
+          "max": 5775
+        },
+        "latinFirst": {
+          "p50": 7,
+          "p95": 60.8,
+          "max": 111.6
+        },
+        "updateMs": {
+          "p50": 1.5,
+          "p95": 20.9,
+          "max": 20.9
+        },
+        "hanOracleMismatches": 0,
+        "runtime": {
+          "node": "v22.23.2",
+          "sqlite": "3.51.3",
+          "platform": "darwin-arm64"
+        }
+      }
+    },
+    "long-12125": {
+      "B4": {
+        "indexBytes": 6997483782,
+        "buildMs": 599931,
+        "jsHeapMB": 1537,
+        "rssAfterQueriesMB": 5658,
+        "han": {
+          "p50": 2248.3,
+          "p95": 4049.1,
+          "max": 7004.8
+        },
+        "latin": {
+          "p50": 7,
+          "p95": 4499.7,
+          "max": 5707.6
+        },
+        "hanFirst": {
+          "p50": 2248.1,
+          "p95": 4045.9,
+          "max": 6820
+        },
+        "latinFirst": {
+          "p50": 10.8,
+          "p95": 4468.9,
+          "max": 5792
+        }
+      },
+      "F1": {
+        "indexBytes": 8929591558,
+        "buildMs": 733938,
+        "jsHeapMB": 160,
+        "rssAfterQueriesMB": 848,
+        "han": {
+          "p50": 1928.7,
+          "p95": 3550.8,
+          "max": 6618.3
+        },
+        "latin": {
+          "p50": 8.4,
+          "p95": 4080,
+          "max": 4861.4
+        },
+        "hanFirst": {
+          "p50": 1933.5,
+          "p95": 3564.6,
+          "max": 6634.8
+        },
+        "latinFirst": {
+          "p50": 8.8,
+          "p95": 4099.4,
+          "max": 4873.6
+        },
+        "updateMs": {
+          "p50": 19.1,
+          "p95": 87.8,
+          "max": 87.8
+        }
+      },
+      "F2A": {
+        "indexBytes": 3157286912,
+        "buildMs": 326234,
+        "jsHeapMB": 144,
+        "rssAfterQueriesMB": 692,
+        "han": {
+          "p50": 145,
+          "p95": 261.4,
+          "max": 599.9
+        },
+        "latin": {
+          "p50": 12.7,
+          "p95": 250.6,
+          "max": 300
+        },
+        "hanFirst": {
+          "p50": 164.3,
+          "p95": 306.3,
+          "max": 554.8
+        },
+        "latinFirst": {
+          "p50": 14.5,
+          "p95": 281.4,
+          "max": 346
+        },
+        "updateMs": {
+          "p50": 46.9,
+          "p95": 258.6,
+          "max": 258.6
+        },
+        "hanOracleMismatches": 0,
+        "runtime": {
+          "node": "v22.23.2",
+          "sqlite": "3.51.3",
+          "platform": "darwin-arm64"
+        }
+      }
+    }
+  },
+  "windows": {
+    "short-200000": {
+      "indexBytes": 2338725888,
+      "buildMs": 760477,
+      "jsHeapMB": 145,
+      "rssAfterQueriesMB": 830,
+      "han": {
+        "p50": 114.9,
+        "p95": 1712.7,
+        "max": 9748.6
+      },
+      "latin": {
+        "p50": 15.9,
+        "p95": 206,
+        "max": 596.3
+      },
+      "updateMs": {
+        "p50": 4.4,
+        "p95": 40.1,
+        "max": 40.1
+      },
+      "hanOracleMismatches": 0,
+      "runtime": {
+        "node": "v22.22.3",
+        "sqlite": "3.51.3",
+        "platform": "win32-x64"
+      }
+    },
+    "long-12125": {
+      "indexBytes": 3157286912,
+      "buildMs": 742386,
+      "jsHeapMB": 145,
+      "rssAfterQueriesMB": 399,
+      "han": {
+        "p50": 362.8,
+        "p95": 639.9,
+        "max": 18200.2
+      },
+      "latin": {
+        "p50": 27.1,
+        "p95": 479.3,
+        "max": 591.1
+      },
+      "updateMs": {
+        "p50": 110.7,
+        "p95": 507.5,
+        "max": 507.5
+      },
+      "hanOracleMismatches": 0,
+      "runtime": {
+        "node": "v22.22.3",
+        "sqlite": "3.51.3",
+        "platform": "win32-x64"
+      }
+    }
+  },
+  "english": {
+    "short-200000": {
+      "baseline": {
+        "identical": 45,
+        "queries": 62,
+        "onlyMeilisearchDocs": 1178,
+        "onlyF2Docs": 1534,
+        "warmMs": {
+          "p50": 32,
+          "p95": 107.1,
+          "max": 198.6
+        }
+      },
+      "A": {
+        "identical": 57,
+        "queries": 62,
+        "onlyMeilisearchDocs": 1020,
+        "onlyF2Docs": 1027,
+        "warmMs": {
+          "p50": 8.8,
+          "p95": 67.5,
+          "max": 130
+        }
+      },
+      "B": {
+        "identical": 43,
+        "queries": 62,
+        "onlyMeilisearchDocs": 1178,
+        "onlyF2Docs": 2478,
+        "warmMs": {
+          "p50": 37.1,
+          "p95": 108.8,
+          "max": 202
+        },
+        "symspell": {
+          "implementation": "symspell 0.5.2 (Rust) -> wasm32-unknown-unknown via wasm-bindgen 0.2.130, lookup_compound",
+          "terms": 183052,
+          "buildMs": 2854.6978329999997,
+          "memoryMb": {
+            "before": {
+              "rss": 45.8,
+              "heapUsed": 3.9,
+              "heapTotal": 6.6,
+              "external": 2.8,
+              "arrayBuffers": 0
+            },
+            "after": {
+              "rss": 256.9,
+              "heapUsed": 3.1,
+              "heapTotal": 5.6,
+              "external": 128.3,
+              "arrayBuffers": 0
+            },
+            "added": {
+              "rss": 211.1,
+              "heapUsed": -0.8,
+              "external": 125.5,
+              "arrayBuffers": 0
+            },
+            "wasmLinearMemory": 126.6
+          }
+        }
+      }
+    },
+    "long-12125": {
+      "baseline": {
+        "identical": 2,
+        "queries": 62,
+        "onlyMeilisearchDocs": 489,
+        "onlyF2Docs": 4685,
+        "warmMs": {
+          "p50": 157.5,
+          "p95": 295.4,
+          "max": 352.5
+        }
+      },
+      "A": {
+        "identical": 9,
+        "queries": 62,
+        "onlyMeilisearchDocs": 2,
+        "onlyF2Docs": 607,
+        "warmMs": {
+          "p50": 142.2,
+          "p95": 282.7,
+          "max": 308.9
+        }
+      },
+      "B": {
+        "identical": 1,
+        "queries": 62,
+        "onlyMeilisearchDocs": 490,
+        "onlyF2Docs": 4727,
+        "warmMs": {
+          "p50": 154.7,
+          "p95": 289,
+          "max": 352.4
+        },
+        "symspell": {
+          "implementation": "symspell 0.5.2 (Rust) -> wasm32-unknown-unknown via wasm-bindgen 0.2.130, lookup_compound",
+          "terms": 231629,
+          "buildMs": 5838.580916,
+          "memoryMb": {
+            "before": {
+              "rss": 45.8,
+              "heapUsed": 3.9,
+              "heapTotal": 6.6,
+              "external": 2.8,
+              "arrayBuffers": 0
+            },
+            "after": {
+              "rss": 343.6,
+              "heapUsed": 3.1,
+              "heapTotal": 5.6,
+              "external": 212.8,
+              "arrayBuffers": 0
+            },
+            "added": {
+              "rss": 297.8,
+              "heapUsed": -0.8,
+              "external": 210,
+              "arrayBuffers": 0
+            },
+            "wasmLinearMemory": 211.1
+          }
+        }
+      }
+    }
+  }
+}
